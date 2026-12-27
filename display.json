@@ -1,5 +1,27 @@
 {
   "note": "默认不展示任何条目。只有写进这里的研究和文章，才会出现在个人作品集上。两个 wiki 里的内容不会自动全部展示。",
-  "research": [],
-  "articles": []
+  "research": [
+    {
+      "slug": "memvid",
+      "topic": "AI Agent 与信息"
+    },
+    {
+      "slug": "agent-reach",
+      "topic": "AI Agent 与信息"
+    },
+    {
+      "slug": "horizon",
+      "topic": "AI Agent 与信息"
+    },
+    {
+      "slug": "layerfs",
+      "topic": "AI Agent 与信息"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2137105307126092045",
+      "topic": "AI Agent"
+    }
+  ]
 }
