@@ -1,0 +1,103 @@
+{
+  "note": "只展示这里列出的条目。删掉一项，作品集就不显示它。两个 wiki 里新增加、但这里没有的条目，不会自动出现在作品集上。",
+  "research": [
+    {
+      "slug": "sonner",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "cmdk",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "input-otp",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "number-flow",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "embla-carousel",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "dnd-kit",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "react-day-picker",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "react-dropzone",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "tanstack-table",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "floating-ui",
+      "topic": "前端组件"
+    },
+    {
+      "slug": "akshare",
+      "topic": "投资与金融"
+    },
+    {
+      "slug": "edgartools",
+      "topic": "投资与金融"
+    },
+    {
+      "slug": "backtesting-py",
+      "topic": "投资与金融"
+    },
+    {
+      "slug": "quantstats",
+      "topic": "投资与金融"
+    },
+    {
+      "slug": "freqtrade",
+      "topic": "投资与金融"
+    },
+    {
+      "slug": "tradingagents",
+      "topic": "投资与金融"
+    },
+    {
+      "slug": "memvid",
+      "topic": "AI Agent 与信息"
+    },
+    {
+      "slug": "agent-reach",
+      "topic": "AI Agent 与信息"
+    },
+    {
+      "slug": "horizon",
+      "topic": "AI Agent 与信息"
+    },
+    {
+      "slug": "layerfs",
+      "topic": "AI Agent 与信息"
+    }
+  ],
+  "articles": [
+    {
+      "id": "2135953856253284813",
+      "topic": "前端组件"
+    },
+    {
+      "id": "2136803772336861525",
+      "topic": "投资与金融"
+    },
+    {
+      "id": "2136858383567511772",
+      "topic": "个人品牌"
+    },
+    {
+      "id": "2137105307126092045",
+      "topic": "AI Agent"
+    }
+  ]
+}
