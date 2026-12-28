@@ -27,5 +27,23 @@
       "id": "wechat-MPgXRZuxlSn1a05ph8RKTg",
       "topic": "AI Agent"
     }
+  ],
+  "terms": [
+    {
+      "slug": "first-principles",
+      "domain": "思维模型"
+    },
+    {
+      "slug": "occams-razor",
+      "domain": "思维模型"
+    },
+    {
+      "slug": "adversarial-review",
+      "domain": "AI 工程"
+    },
+    {
+      "slug": "ablation-study",
+      "domain": "科研方法"
+    }
   ]
 }
