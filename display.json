@@ -44,6 +44,102 @@
     {
       "slug": "ablation-study",
       "domain": "科研方法"
+    },
+    {
+      "slug": "implicit-invariant",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "deterministic-check",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "shift-left",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "implicit-state-machine",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "property-based-testing",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "formal-verification",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "fuzzing",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "empirical-proof",
+      "domain": "软件工程"
+    },
+    {
+      "slug": "in-your-own-words",
+      "domain": "Agent 工作流"
+    },
+    {
+      "slug": "wish-driven-programming",
+      "domain": "Agent 工作流"
+    },
+    {
+      "slug": "swarm-it",
+      "domain": "Agent 工作流"
+    },
+    {
+      "slug": "max-entropy",
+      "domain": "Agent 工作流"
+    },
+    {
+      "slug": "gardening",
+      "domain": "Agent 工作流"
+    },
+    {
+      "slug": "disappearing-plugin",
+      "domain": "Agent 工作流"
+    },
+    {
+      "slug": "input-buffering",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "invisible-tutorial",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "systemic-interactions",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "ai-director",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "pity-system",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "variable-ratio-reinforcement",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "economy-sink",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "favor-the-shooter",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "diegetic-ui",
+      "domain": "游戏设计"
+    },
+    {
+      "slug": "silhouette-readability",
+      "domain": "游戏设计"
     }
   ]
 }
