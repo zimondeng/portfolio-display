@@ -3,7 +3,7 @@
   "name": "经济回收机制",
   "en": "Economy Sink",
   "domain": "游戏设计",
-  "source": "所属领域：游戏设计、游戏经济与数值策划。 可以核实的出处： 英文维基百科 [Gold sink](https://en.wikipedia.org/wiki/Gold_sinks) 写道：“Gold sink is an economic process by which a video game's ingame currency ('gold'), or any item that can be valued against it, is removed.”（金币回收是一种经济过程，通过它移除游戏内货币“金币”，或任何可以按金币估值的物品。） 同页写道：金币回收最常用于角色扮演游戏和大型多人在线游戏，通常用来在任务、打怪掉落等产出源持续给玩家输送财富时减少通货膨胀；没有回收机制，就会出现通货膨胀。金币回收也常被称为 drains 或 gold drains。 Vineer 的清单收录了 economy sink，shane wei 注释为「经济回收池」。",
+  "source": "所属领域：游戏设计、游戏经济与数值策划。 可以核实的出处： 英文维基百科 Gold sink（https://en.wikipedia.org/wiki/Gold_sinks） 写道：“Gold sink is an economic process by which a video game's ingame currency ('gold'), or any item that can be valued against it, is removed.”（金币回收是一种经济过程，通过它移除游戏内货币“金币”，或任何可以按金币估值的物品。） 同页写道：金币回收最常用于角色扮演游戏和大型多人在线游戏，通常用来在任务、打怪掉落等产出源持续给玩家输送财富时减少通货膨胀；没有回收机制，就会出现通货膨胀。金币回收也常被称为 drains 或 gold drains。 Vineer 的清单收录了 economy sink，shane wei 注释为「经济回收池」。",
   "oneLiner": "经济回收机制是持续消耗或移除玩家货币、资源的游戏机制，例如修理费、强化费用、交易税，用来抵消不断产出的货币，防止游戏内通货膨胀。",
   "aiHighlight": "让 AI 设计或实现游戏经济时，明确要求加入经济回收机制，并说明回收方式、比例和对不同阶段玩家的影响。",
   "explanation": [

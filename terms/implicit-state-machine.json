@@ -3,7 +3,7 @@
   "name": "隐式状态机",
   "en": "Implicit State Machine",
   "domain": "软件工程",
-  "source": "所属领域：软件工程、软件设计，以及 AI 编程和 Agent 开发。 可以核实的出处： 状态机（有限状态机）是通行概念：一个抽象机器在任一时刻只能处于有限个状态中的一个，并在输入到来时从一个状态转到另一个状态，这个变化叫转换（transition）。依据英文维基百科 [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine)。 Vineer 的清单收录了 implicit state machines，shane wei 注释为「隐式状态机」。本次用 `from:poteto \"implicit state\"` 搜索 poteto 的帖子，没有找到她直接使用这个说法的原帖。 “隐式状态机”没有找到通行的辞书定义。一份公开的第三方编码技能说明 [no-implicit-states](https://raw.githubusercontent.com/adalundhe/astack/68da0fa0549c3f0314b924dfb6698630baae6e23/harness/codex/skills/no-implicit-states/SKILL.md) 描述了同类问题：“groups of booleans or nullable fields encoding a lifecycle (`isLoading` + `error` + `data`; `connected` + `retrying`)”，并建议用一个类型表示命名状态、把转换集中到一处。这只是一份实践说明，不是权威定义。",
+  "source": "所属领域：软件工程、软件设计，以及 AI 编程和 Agent 开发。 可以核实的出处： 状态机（有限状态机）是通行概念：一个抽象机器在任一时刻只能处于有限个状态中的一个，并在输入到来时从一个状态转到另一个状态，这个变化叫转换（transition）。依据英文维基百科 Finite-state machine（https://en.wikipedia.org/wiki/Finite-state_machine）。 Vineer 的清单收录了 implicit state machines，shane wei 注释为「隐式状态机」。本次用 `from:poteto \"implicit state\"` 搜索 poteto 的帖子，没有找到她直接使用这个说法的原帖。 “隐式状态机”没有找到通行的辞书定义。一份公开的第三方编码技能说明 no-implicit-states（https://raw.githubusercontent.com/adalundhe/astack/68da0fa0549c3f0314b924dfb6698630baae6e23/harness/codex/skills/no-implicit-states/SKILL.md） 描述了同类问题：“groups of booleans or nullable fields encoding a lifecycle (`isLoading` + `error` + `data`; `connected` + `retrying`)”，并建议用一个类型表示命名状态、把转换集中到一处。这只是一份实践说明，不是权威定义。",
   "oneLiner": "隐式状态机是指一段逻辑其实在不同状态之间切换，但状态和状态转换没有被明确建模，而是散落在多个布尔值、可空字段或标志位里；这些标志位的组合里往往存在本不该出现的非法状态。",
   "aiHighlight": "看到 AI 写出一组互相牵制的布尔标志时，点名“这里有隐式状态机”，要求它改成显式状态机，让非法组合在类型上就不可能出现。",
   "explanation": [

@@ -3,7 +3,7 @@
   "name": "用自己的话复述",
   "en": "Restate in Your Own Words",
   "domain": "Agent 工作流",
-  "source": "所属领域：沟通与协作方法，以及 Agent 工作流、AI 编程。 可以核实的出处： “用自己的话复述”与沟通研究里的复述（paraphrasing）相近。英文维基百科 [Active listening](https://en.wikipedia.org/wiki/Active_listening) 写道：复述是用自己的话表达说话者的意思，以表明自己的理解；复述通过总结对方的话并核实准确性，来澄清可能的误解。 Vineer 的清单收录了 restate in your own words。shane wei 注释为「让 Agent 先用自己的话复述目标和问题」，并在 pstack 心法部分写道：“干活前先让它 restate in your own words 对齐理解。” 本次用 `from:poteto \"own words\"` 搜索 poteto 的帖子，没有找到她直接使用这个说法的原帖。因此这里的 Agent 用法依据 Vineer 的清单和 shane wei 的注释。 这个说法本身是日常英语表达，没有专门的学术定义。",
+  "source": "所属领域：沟通与协作方法，以及 Agent 工作流、AI 编程。 可以核实的出处： “用自己的话复述”与沟通研究里的复述（paraphrasing）相近。英文维基百科 Active listening（https://en.wikipedia.org/wiki/Active_listening） 写道：复述是用自己的话表达说话者的意思，以表明自己的理解；复述通过总结对方的话并核实准确性，来澄清可能的误解。 Vineer 的清单收录了 restate in your own words。shane wei 注释为「让 Agent 先用自己的话复述目标和问题」，并在 pstack 心法部分写道：“干活前先让它 restate in your own words 对齐理解。” 本次用 `from:poteto \"own words\"` 搜索 poteto 的帖子，没有找到她直接使用这个说法的原帖。因此这里的 Agent 用法依据 Vineer 的清单和 shane wei 的注释。 这个说法本身是日常英语表达，没有专门的学术定义。",
   "oneLiner": "用自己的话复述是在动手之前，让对方（在 AI 编程里是 Agent）不用照抄原文，而是用自己的语言重新说出对目标、需求和约束的理解，以便尽早发现理解偏差。",
   "aiHighlight": "给 Agent 派一个较长或容易歧义的任务时，先要求它 restate in your own words，复述目标、范围和验收标准，确认后再执行。",
   "explanation": [

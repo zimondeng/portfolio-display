@@ -3,7 +3,7 @@
   "name": "输入缓冲",
   "en": "Input Buffering",
   "domain": "游戏设计",
-  "source": "所属领域：游戏设计、操作手感，以及游戏开发中的 AI 编程。 可以核实的出处： SmashWiki 的 [Buffer](https://www.ssbwiki.com/Buffering) 条目写道：Buffering（先行入力，Preceding input）是一种游戏机制，玩家可以在动作尚不能在游戏中执行之前不久输入该动作，动作会在第一个可能的帧执行。同页说许多不同类型的游戏都实现了某种缓冲系统，但在格斗游戏中最为人所知，因为降低对帧级精确输入的要求，能让连招更容易，提高休闲玩家的可玩性。 同页也指出缓冲的副作用：玩家输入的招式可能在角色已经移动到别的位置后才生效，例如在平台边缘附近输入的攻击，可能在离开平台后变成空中攻击。 Vineer 的清单收录了 input buffering，shane wei 注释为「输入缓冲」。poteto 2026-12-12 的帖子在 “some words to yell at the swarm” 下列出了 input buffering，没有解释。",
+  "source": "所属领域：游戏设计、操作手感，以及游戏开发中的 AI 编程。 可以核实的出处： SmashWiki 的 Buffer（https://www.ssbwiki.com/Buffering） 条目写道：Buffering（先行入力，Preceding input）是一种游戏机制，玩家可以在动作尚不能在游戏中执行之前不久输入该动作，动作会在第一个可能的帧执行。同页说许多不同类型的游戏都实现了某种缓冲系统，但在格斗游戏中最为人所知，因为降低对帧级精确输入的要求，能让连招更容易，提高休闲玩家的可玩性。 同页也指出缓冲的副作用：玩家输入的招式可能在角色已经移动到别的位置后才生效，例如在平台边缘附近输入的攻击，可能在离开平台后变成空中攻击。 Vineer 的清单收录了 input buffering，shane wei 注释为「输入缓冲」。poteto 2026-12-12 的帖子在 “some words to yell at the swarm” 下列出了 input buffering，没有解释。",
   "oneLiner": "输入缓冲是一种操作手感机制：玩家在某个动作还不能执行时提前按下了按键，游戏先把这次输入记下来，等到条件满足时立刻执行，从而减少因为按早了一点而导致操作无效的情况。",
   "aiHighlight": "让 AI 编写角色控制代码时，明确要求给关键动作加输入缓冲，并指定缓冲时长和哪些动作可以缓冲。",
   "explanation": [

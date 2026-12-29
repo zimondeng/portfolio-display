@@ -3,7 +3,7 @@
   "name": "系统性交互",
   "en": "Systemic Interactions",
   "domain": "游戏设计",
-  "source": "所属领域：游戏设计、系统设计，以及游戏开发中的 AI 编程。 可以核实的出处： Game Developer 上 Mike Sellers 2015 年 5 月 18 日的文章 [Systems, Game Systems, and Systemic Games](https://www.gamedeveloper.com/design/systems-game-systems-and-systemic-games) 写道：所有系统有一些共同点，“a system is made of parts that interact to form a purposeful whole”（系统由相互作用、形成有目的整体的部分组成）；系统中对象的行为可能改变自身状态，也可能与其他对象通信，从而改变它们的状态和行为。 Vineer 的清单收录了 systemic interactions，shane wei 注释为「系统性交互」。poteto 2026-12-12 的帖子列出了 systemic interactions，没有解释。 “systemic interactions” 这个具体短语，本次没有找到单独的定义页面。这里按系统与系统性游戏设计的通行讨论，以及清单中的用法来写。",
+  "source": "所属领域：游戏设计、系统设计，以及游戏开发中的 AI 编程。 可以核实的出处： Game Developer 上 Mike Sellers 2015 年 5 月 18 日的文章 Systems, Game Systems, and Systemic Games（https://www.gamedeveloper.com/design/systems-game-systems-and-systemic-games） 写道：所有系统有一些共同点，“a system is made of parts that interact to form a purposeful whole”（系统由相互作用、形成有目的整体的部分组成）；系统中对象的行为可能改变自身状态，也可能与其他对象通信，从而改变它们的状态和行为。 Vineer 的清单收录了 systemic interactions，shane wei 注释为「系统性交互」。poteto 2026-12-12 的帖子列出了 systemic interactions，没有解释。 “systemic interactions” 这个具体短语，本次没有找到单独的定义页面。这里按系统与系统性游戏设计的通行讨论，以及清单中的用法来写。",
   "oneLiner": "系统性交互是指游戏中多个系统按照各自的规则相互作用，从而产生设计者没有逐条预先写死的玩法和结果，例如火能点燃草地、水能灭火、冰能冻住水面。",
   "aiHighlight": "让 AI 实现游戏玩法时，要求用系统性交互：定义通用属性和统一规则，让系统之间相互作用，而不是逐个组合写死逻辑。",
   "explanation": [

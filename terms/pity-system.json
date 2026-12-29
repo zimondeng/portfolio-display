@@ -3,7 +3,7 @@
   "name": "保底机制",
   "en": "Pity System",
   "domain": "游戏设计",
-  "source": "所属领域：游戏设计、游戏数值、抽卡与随机奖励系统。 可以核实的出处： 英文维基百科 [Gacha game](https://en.wikipedia.org/wiki/Gacha_game) 写道：一些抽卡游戏实现了 “pity” 或 “sparking” 这样的安全网机制，在达到特定尝试次数后保证获得特定物品。 同页区分了两种保底：“Soft pity increases the base drop rate incrementally after a player reaches a designated pull threshold without receiving a high-rarity item.”（软保底：玩家达到指定抽取次数仍未获得高稀有度物品后，逐步提高基础掉落率。）“Hard pity guarantees that a high-rarity or featured item will automatically drop once a fixed maximum number of pulls is reached.”（硬保底：达到固定的最大抽取次数时，保证自动掉落高稀有度或特定物品。） 同页还提到，保底机制可能让玩家产生被困住的感觉，觉得已经投入太多而不能放弃。 Vineer 的清单收录了 pity timer，shane wei 注释为「保底机制」。",
+  "source": "所属领域：游戏设计、游戏数值、抽卡与随机奖励系统。 可以核实的出处： 英文维基百科 Gacha game（https://en.wikipedia.org/wiki/Gacha_game） 写道：一些抽卡游戏实现了 “pity” 或 “sparking” 这样的安全网机制，在达到特定尝试次数后保证获得特定物品。 同页区分了两种保底：“Soft pity increases the base drop rate incrementally after a player reaches a designated pull threshold without receiving a high-rarity item.”（软保底：玩家达到指定抽取次数仍未获得高稀有度物品后，逐步提高基础掉落率。）“Hard pity guarantees that a high-rarity or featured item will automatically drop once a fixed maximum number of pulls is reached.”（硬保底：达到固定的最大抽取次数时，保证自动掉落高稀有度或特定物品。） 同页还提到，保底机制可能让玩家产生被困住的感觉，觉得已经投入太多而不能放弃。 Vineer 的清单收录了 pity timer，shane wei 注释为「保底机制」。",
   "oneLiner": "保底机制是一种随机奖励的兜底规则：玩家连续多次没有获得稀有奖励后，系统会逐步提高获得概率（软保底），或者在达到固定次数时直接给予（硬保底），从而限制玩家最坏情况下的投入。",
   "aiHighlight": "让 AI 实现随机奖励逻辑时，明确说明保底类型（软保底、硬保底）、触发次数、概率增长方式和计数何时重置。",
   "explanation": [

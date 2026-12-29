@@ -3,7 +3,7 @@
   "name": "形式化验证",
   "en": "Formal Verification",
   "domain": "软件工程",
-  "source": "所属领域：形式化方法、硬件与软件验证、软件工程，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 [Formal verification](https://en.wikipedia.org/wiki/Formal_verification) 写道：在硬件和软件系统的语境下，形式化验证是用数学的形式化方法，证明或推翻一个系统相对于某份形式化规格或性质的正确性。同页介绍模型检查是对数学模型做系统、穷尽的探索。 相关内容反例：英文维基百科 [Counterexample](https://en.wikipedia.org/wiki/Counterexample) 写道，反例是一个与某项主张、假设或概括相矛盾的具体例子；在逻辑里，反例可以推翻一个全称命题。 poteto 2026-11-28 的帖子把 “find all implicit invariants, formally prove them or find counterexamples” 列为提示词例子。她 2026-12-07 的技术清单把“形式化方法（在所有输入上证明行为）”单列一类，举例有 TLA+ 模型检查、Lean 或 Coq 等证明助手、Z3 等 SMT 求解器和契约式设计。 Vineer 的清单收录了 formal verification，shane wei 注释为「形式化验证」。",
+  "source": "所属领域：形式化方法、硬件与软件验证、软件工程，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 Formal verification（https://en.wikipedia.org/wiki/Formal_verification） 写道：在硬件和软件系统的语境下，形式化验证是用数学的形式化方法，证明或推翻一个系统相对于某份形式化规格或性质的正确性。同页介绍模型检查是对数学模型做系统、穷尽的探索。 相关内容反例：英文维基百科 Counterexample（https://en.wikipedia.org/wiki/Counterexample） 写道，反例是一个与某项主张、假设或概括相矛盾的具体例子；在逻辑里，反例可以推翻一个全称命题。 poteto 2026-11-28 的帖子把 “find all implicit invariants, formally prove them or find counterexamples” 列为提示词例子。她 2026-12-07 的技术清单把“形式化方法（在所有输入上证明行为）”单列一类，举例有 TLA+ 模型检查、Lean 或 Coq 等证明助手、Z3 等 SMT 求解器和契约式设计。 Vineer 的清单收录了 formal verification，shane wei 注释为「形式化验证」。",
   "oneLiner": "形式化验证是用数学和逻辑的方法，证明或推翻一个系统相对于某份形式化规格或性质的正确性；如果性质不成立，验证工具往往能给出一个具体的反例。",
   "aiHighlight": "要求 AI 证明某条性质时，点名“形式化验证”，并要求证明成立就给出检查结果，不成立就给出反例，避免只得到一句“应该没问题”。",
   "explanation": [

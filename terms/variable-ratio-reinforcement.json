@@ -3,7 +3,7 @@
   "name": "变比率奖励",
   "en": "Variable Ratio Reinforcement",
   "domain": "游戏设计",
-  "source": "所属领域：行为心理学、操作性条件反射，以及游戏设计中的奖励系统。 可以核实的出处： 英文维基百科 [Operant conditioning](https://en.wikipedia.org/wiki/Operant_conditioning) 写道：“Variable ratio schedule: Reinforcement occurs after a variable number of responses have been emitted since the previous reinforcement. This schedule typically yields a very high, persistent rate of response.”（变比率程序：自上一次强化之后，行为发生了不定次数后才给予强化。这种程序通常会产生非常高且持久的反应频率。） 同页还写道：老虎机按变比率程序支付奖励，会让赌博者产生这种持续拉杆的行为；老虎机和其他赌博形式的变比率回报，常被引用为赌博成瘾的一个因素。 Vineer 的清单收录了 variable ratio rewards，shane wei 注释为「变比率奖励」。",
+  "source": "所属领域：行为心理学、操作性条件反射，以及游戏设计中的奖励系统。 可以核实的出处： 英文维基百科 Operant conditioning（https://en.wikipedia.org/wiki/Operant_conditioning） 写道：“Variable ratio schedule: Reinforcement occurs after a variable number of responses have been emitted since the previous reinforcement. This schedule typically yields a very high, persistent rate of response.”（变比率程序：自上一次强化之后，行为发生了不定次数后才给予强化。这种程序通常会产生非常高且持久的反应频率。） 同页还写道：老虎机按变比率程序支付奖励，会让赌博者产生这种持续拉杆的行为；老虎机和其他赌博形式的变比率回报，常被引用为赌博成瘾的一个因素。 Vineer 的清单收录了 variable ratio rewards，shane wei 注释为「变比率奖励」。",
   "oneLiner": "变比率奖励是行为心理学中的一种强化安排：某种行为在发生了不确定次数之后才得到奖励，平均次数相对固定，但具体哪一次会得到奖励无法预测；这种安排通常会让行为以较高且持久的频率重复出现。",
   "aiHighlight": "让 AI 实现奖励逻辑时，说明采用变比率奖励、每次行动的奖励概率，并要求用模拟验证长期平均频率。",
   "explanation": [

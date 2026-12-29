@@ -3,7 +3,7 @@
   "name": "基于属性的测试",
   "en": "Property-Based Testing",
   "domain": "软件工程",
-  "source": "所属领域：软件测试、软件工程，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 [QuickCheck](https://en.wikipedia.org/wiki/QuickCheck) 写道：QuickCheck 是最初用 Haskell 编写的测试库，通过生成测试用例来辅助软件测试，这种方式称为 property testing（属性测试）；开发者是 Koen Claessen 和 John Hughes，发布于 1999 年。 同页说明了做法：在 QuickCheck 里，针对函数应当满足的逻辑性质写断言，QuickCheck 尝试生成能推翻这些断言的测试用例；找到后，再通过去掉或简化不必要的输入数据，把它缩小成最小的失败子集。 注意：英文维基百科的 “Property testing” 条目讲的是理论计算机科学里的另一件事（对巨大对象的性质做近似判定的超快算法），不要和软件测试里的 property-based testing 混为一谈。 poteto 2026-11-28 的帖子把 “turn every bug we've ever fixed into a property test”（把我们修过的每个 Bug 都变成属性测试）列为提示词例子。她 2026-12-07 的技术清单把 property-based testing 和 fuzzing 列在“测试（在示例上检查行为）”一类。 Vineer 的清单收录了 property based testing，shane wei 注释为「基于属性的测试」。",
+  "source": "所属领域：软件测试、软件工程，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 QuickCheck（https://en.wikipedia.org/wiki/QuickCheck） 写道：QuickCheck 是最初用 Haskell 编写的测试库，通过生成测试用例来辅助软件测试，这种方式称为 property testing（属性测试）；开发者是 Koen Claessen 和 John Hughes，发布于 1999 年。 同页说明了做法：在 QuickCheck 里，针对函数应当满足的逻辑性质写断言，QuickCheck 尝试生成能推翻这些断言的测试用例；找到后，再通过去掉或简化不必要的输入数据，把它缩小成最小的失败子集。 注意：英文维基百科的 “Property testing” 条目讲的是理论计算机科学里的另一件事（对巨大对象的性质做近似判定的超快算法），不要和软件测试里的 property-based testing 混为一谈。 poteto 2026-11-28 的帖子把 “turn every bug we've ever fixed into a property test”（把我们修过的每个 Bug 都变成属性测试）列为提示词例子。她 2026-12-07 的技术清单把 property-based testing 和 fuzzing 列在“测试（在示例上检查行为）”一类。 Vineer 的清单收录了 property based testing，shane wei 注释为「基于属性的测试」。",
   "oneLiner": "基于属性的测试是先写出程序在各种输入下都必须满足的性质（属性），再由测试框架自动生成大量输入去检验这些性质；一旦找到违反性质的输入，框架通常还会把它化简成更小的失败用例。",
   "aiHighlight": "让 AI 实现算法时，要求它同时写出基于属性的测试，并报告生成了多少输入、是否找到反例，覆盖人工示例想不到的边界情况。",
   "explanation": [

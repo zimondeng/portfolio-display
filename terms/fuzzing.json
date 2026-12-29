@@ -3,7 +3,7 @@
   "name": "模糊测试",
   "en": "Fuzzing",
   "domain": "软件工程",
-  "source": "所属领域：软件测试、软件安全，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 [Fuzzing](https://en.wikipedia.org/wiki/Fuzzing) 写道：模糊测试是一种自动化软件测试技术，向计算机程序提供无效、意外或随机的数据作为输入，然后监视程序是否出现崩溃、内置断言失败或潜在内存泄漏等异常。 同页说明历史：“fuzz” 一词源自 1988 年威斯康星大学 Barton Miller 教授讲授的研究生课程 Advanced Operating Systems（CS736）中的一个课程项目，结果随后在 1990 年发表。 同页还指出，有效的模糊测试器会生成“半有效”的输入：既能通过解析器，又能在程序更深处触发意外行为。 poteto 2026-12-07 的技术清单把 fuzzing 和 property-based testing 一起列在测试一类。Vineer 的清单收录了 fuzzing，shane wei 注释为「模糊测试」。",
+  "source": "所属领域：软件测试、软件安全，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 Fuzzing（https://en.wikipedia.org/wiki/Fuzzing） 写道：模糊测试是一种自动化软件测试技术，向计算机程序提供无效、意外或随机的数据作为输入，然后监视程序是否出现崩溃、内置断言失败或潜在内存泄漏等异常。 同页说明历史：“fuzz” 一词源自 1988 年威斯康星大学 Barton Miller 教授讲授的研究生课程 Advanced Operating Systems（CS736）中的一个课程项目，结果随后在 1990 年发表。 同页还指出，有效的模糊测试器会生成“半有效”的输入：既能通过解析器，又能在程序更深处触发意外行为。 poteto 2026-12-07 的技术清单把 fuzzing 和 property-based testing 一起列在测试一类。Vineer 的清单收录了 fuzzing，shane wei 注释为「模糊测试」。",
   "oneLiner": "模糊测试是一种自动化软件测试技术：向程序输入无效、异常或随机的数据，并监视程序是否出现崩溃、断言失败或内存泄漏等异常，从而发现人工测试难以覆盖的边界问题。",
   "aiHighlight": "让 AI 编写处理外部输入的代码后，要求它对入口做模糊测试，保存导致崩溃的输入，并报告发现的问题和修复情况。",
   "explanation": [

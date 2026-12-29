@@ -3,7 +3,7 @@
   "name": "gardening",
   "en": "Gardening",
   "domain": "Agent 工作流",
-  "source": "所属领域：Agent 工作流、代码库维护、软件工程。 可以核实的出处： Vineer 的清单收录了 gardening。shane wei 注释为「定期整理代码库，让它对 Agent 更友好、更省 Token」，并举例“挂个像 samwise 这样的园丁 bot 定期清理代码库”。 poteto 2026-12-05 发帖介绍 samwise：“it's a good day to do some gardening of your code! introducing my new @bot samwise”，并说明 “he'll set you up with a regular routine to make your codebase more deterministic, verifiable, and token efficient for agents”。同日她回复别人：“samwise is a gardener!!” 这与 shane wei 的注释基本一致。 把软件维护比作园艺并不是新说法。Jeff Atwood 在 [Tending Your Software Garden](https://blog.codinghorror.com/tending-your-software-garden/) 中写道，他更认同 Andy Hunt 和 Dave Thomas 提倡的模式，他称之为 tending your software garden，并把维护网站比作给花园除草。",
+  "source": "所属领域：Agent 工作流、代码库维护、软件工程。 可以核实的出处： Vineer 的清单收录了 gardening。shane wei 注释为「定期整理代码库，让它对 Agent 更友好、更省 Token」，并举例“挂个像 samwise 这样的园丁 bot 定期清理代码库”。 poteto 2026-12-05 发帖介绍 samwise：“it's a good day to do some gardening of your code! introducing my new @bot samwise”，并说明 “he'll set you up with a regular routine to make your codebase more deterministic, verifiable, and token efficient for agents”。同日她回复别人：“samwise is a gardener!!” 这与 shane wei 的注释基本一致。 把软件维护比作园艺并不是新说法。Jeff Atwood 在 Tending Your Software Garden（https://blog.codinghorror.com/tending-your-software-garden/） 中写道，他更认同 Andy Hunt 和 Dave Thomas 提倡的模式，他称之为 tending your software garden，并把维护网站比作给花园除草。",
   "oneLiner": "在 poteto 的 Agent 语境里，gardening 指定期整理代码库，例如清理死代码、过时文档和不一致的写法，让代码库对 Agent 更确定、更可验证、更省 Token；执行这类定期整理的自动化机器人被称为园丁 bot。",
   "aiHighlight": "要求 AI 给仓库做一次 gardening，找出死代码、过时文档和不一致的写法，让代码库对 Agent 更确定、更可验证、更省 Token。",
   "explanation": [

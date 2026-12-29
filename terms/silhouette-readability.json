@@ -3,7 +3,7 @@
   "name": "剪影可读性",
   "en": "Silhouette Readability",
   "domain": "游戏设计",
-  "source": "所属领域：游戏美术、角色设计、视觉可读性。 可以核实的出处： Unity 官方博客 2026 年 12 月 17 日的文章 [How to design a recognizable character for your video game](https://unity.com/blog/design-recognizable-video-game-characters) 介绍了剪影测试：“Fill your character in solid black and look at the shape. Can you still tell who it is?”（把角色填成纯黑色，看它的形状。你还能认出它是谁吗？）同文写道：“A strong outline is what lets a character read at a distance, at a small size, and in a crowded scene.”（有力的轮廓让角色在远处、小尺寸和拥挤场景中仍能被辨认。） 同文建议夸大一两个特征，例如过大的帽子、长尾巴、独特的姿态，因为细微差别在游戏画面的尺度下容易消失。 Vineer 的清单收录了 silhouette readability，shane wei 注释为「剪影可读性」。",
+  "source": "所属领域：游戏美术、角色设计、视觉可读性。 可以核实的出处： Unity 官方博客 2026 年 12 月 17 日的文章 How to design a recognizable character for your video game（https://unity.com/blog/design-recognizable-video-game-characters） 介绍了剪影测试：“Fill your character in solid black and look at the shape. Can you still tell who it is?”（把角色填成纯黑色，看它的形状。你还能认出它是谁吗？）同文写道：“A strong outline is what lets a character read at a distance, at a small size, and in a crowded scene.”（有力的轮廓让角色在远处、小尺寸和拥挤场景中仍能被辨认。） 同文建议夸大一两个特征，例如过大的帽子、长尾巴、独特的姿态，因为细微差别在游戏画面的尺度下容易消失。 Vineer 的清单收录了 silhouette readability，shane wei 注释为「剪影可读性」。",
   "oneLiner": "剪影可读性是指角色、敌人或物体在只剩轮廓、看不到颜色和细节时，仍然能被认出是谁、是什么、处于什么状态的程度；剪影越清晰、特征越鲜明，玩家在远处、小尺寸或混乱场景中就越容易辨认。",
   "aiHighlight": "让 AI 生成或评价角色设计时，要求它做剪影测试，从剪影可读性的角度检查角色在远处或混乱场景中能否被区分。",
   "explanation": [

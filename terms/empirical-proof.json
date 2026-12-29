@@ -3,7 +3,7 @@
   "name": "实证",
   "en": "Empirical / Boot and Verify",
   "domain": "软件工程",
-  "source": "所属领域：科学方法、软件工程与测试，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 [Empirical evidence](https://en.wikipedia.org/wiki/Empirical_evidence) 写道：实证证据是通过感官经验或实验程序获得的证据；“empirical” 源自希腊语 empeiría（经验），通常理解为可观察的东西，与不可观察或纯理论的对象相对。 Vineer 的清单收录了 empirical。shane wei 注释为「必须实证验证，不能嘴上说 it works」，并补充了 empirically prove / boot and verify（实证跑通并启动验证）。 poteto 2026-12-12 的帖子写道：“stop telling me \\\"it works.\\\" ... boot the game, verify it empirically”（别再跟我说“能用了”……把游戏启动起来，用实证去验证）。这与 shane wei 的注释一致。",
+  "source": "所属领域：科学方法、软件工程与测试，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 Empirical evidence（https://en.wikipedia.org/wiki/Empirical_evidence） 写道：实证证据是通过感官经验或实验程序获得的证据；“empirical” 源自希腊语 empeiría（经验），通常理解为可观察的东西，与不可观察或纯理论的对象相对。 Vineer 的清单收录了 empirical。shane wei 注释为「必须实证验证，不能嘴上说 it works」，并补充了 empirically prove / boot and verify（实证跑通并启动验证）。 poteto 2026-12-12 的帖子写道：“stop telling me \\\"it works.\\\" ... boot the game, verify it empirically”（别再跟我说“能用了”……把游戏启动起来，用实证去验证）。这与 shane wei 的注释一致。",
   "oneLiner": "实证是用实际运行、观察或实验得到的结果来证明一个结论，而不是只凭推理或口头说“能用”；在 AI 编程里，它要求 Agent 真正把程序启动起来、跑一遍相关流程，并拿出运行结果作为证据。",
   "aiHighlight": "验收 Agent 的改动时，要求它“实证验证”“boot and verify”，附上实际运行的证据，而不是只看它说“已完成”。",
   "explanation": [

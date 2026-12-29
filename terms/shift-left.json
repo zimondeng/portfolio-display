@@ -3,7 +3,7 @@
   "name": "左移",
   "en": "Shift Left",
   "domain": "软件工程",
-  "source": "所属领域：软件测试与软件工程，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 [Shift-left testing](https://en.wikipedia.org/wiki/Shift-left_testing) 写道：左移测试是一种在生命周期更早阶段进行测试的方法（即在项目时间线上往左移），是 “test early and often”（尽早并经常测试）这句格言的前半句；这个说法由 Larry Smith 在 2001 年提出。 在 Agent 语境里，poteto 2026-12-20 发帖：“whenever you find yourself correcting your agent, tell it to \\\"shift left\\\"”（每当你发现自己在纠正 Agent，就让它 “shift left”）。她 2026-12-27 转发了 Addy Osmani 的帖子，开头是 “When you notice yourself catching an agent error, ask it to shift left.” Vineer 的清单收录了 shift left。shane wei 注释为「发现错误立刻把检查前移」，这描述的是发现错误之后的补救动作，比“在流程早期测试”的原意更窄。",
+  "source": "所属领域：软件测试与软件工程，以及 AI 编程和 Agent 开发。 可以核实的出处： 英文维基百科 Shift-left testing（https://en.wikipedia.org/wiki/Shift-left_testing） 写道：左移测试是一种在生命周期更早阶段进行测试的方法（即在项目时间线上往左移），是 “test early and often”（尽早并经常测试）这句格言的前半句；这个说法由 Larry Smith 在 2001 年提出。 在 Agent 语境里，poteto 2026-12-20 发帖：“whenever you find yourself correcting your agent, tell it to \\\"shift left\\\"”（每当你发现自己在纠正 Agent，就让它 “shift left”）。她 2026-12-27 转发了 Addy Osmani 的帖子，开头是 “When you notice yourself catching an agent error, ask it to shift left.” Vineer 的清单收录了 shift left。shane wei 注释为「发现错误立刻把检查前移」，这描述的是发现错误之后的补救动作，比“在流程早期测试”的原意更窄。",
   "oneLiner": "左移是把发现问题的检查（测试、静态分析、评审等）尽量提前到开发流程更早的阶段，而不是等到开发后期或上线后才发现；在 AI 编程里，它还指每当发现 Agent 犯了某个错误，就要求它把对应的检查前移，让同类错误更早被拦住。",
   "aiHighlight": "每次人工纠正 Agent 的输出后，对它说“shift left”，要求它把能发现这个错误的检查前移到更早的环节，让同类错误下次更早被拦住。",
   "explanation": [

@@ -3,7 +3,7 @@
   "name": "无形新手引导",
   "en": "Invisible Tutorial",
   "domain": "游戏设计",
-  "source": "所属领域：游戏设计、游戏用户体验，也可迁移到一般产品的新手引导。 可以核实的出处： Game Developer 上 Alex Pine 2019 年 9 月 10 日的文章 [Methods of creating invisible tutorials](https://www.gamedeveloper.com/design/methods-of-creating-invisible-tutorials) 写道：“Invisible tutorials are seamlessly integrated in the gameplay, communicating all the necessary information without using text, patronizing the player or disrupting the flow of the game.”（无形新手引导无缝融入玩法，传达所有必要信息，而不使用文字、不居高临下地对待玩家、不打断游戏流程。） 同文介绍了几种方法，包括可供性（affordances，设计中暗示物体如何被使用的线索）和技能门（skill gates，阻止玩家前进、直到玩家学会某项技能的关卡设计元素），并以《超级马里奥兄弟》第一关开头挡住去路、需要学会跳跃才能通过的敌人作为常见例子。 同文也提醒：无形引导同样不应一开始就堆太多内容，并且需要试玩来确认重要信息都已传达。 Vineer 的清单收录了 invisible tutorial，shane wei 注释为「无形新手引导」。",
+  "source": "所属领域：游戏设计、游戏用户体验，也可迁移到一般产品的新手引导。 可以核实的出处： Game Developer 上 Alex Pine 2019 年 9 月 10 日的文章 Methods of creating invisible tutorials（https://www.gamedeveloper.com/design/methods-of-creating-invisible-tutorials） 写道：“Invisible tutorials are seamlessly integrated in the gameplay, communicating all the necessary information without using text, patronizing the player or disrupting the flow of the game.”（无形新手引导无缝融入玩法，传达所有必要信息，而不使用文字、不居高临下地对待玩家、不打断游戏流程。） 同文介绍了几种方法，包括可供性（affordances，设计中暗示物体如何被使用的线索）和技能门（skill gates，阻止玩家前进、直到玩家学会某项技能的关卡设计元素），并以《超级马里奥兄弟》第一关开头挡住去路、需要学会跳跃才能通过的敌人作为常见例子。 同文也提醒：无形引导同样不应一开始就堆太多内容，并且需要试玩来确认重要信息都已传达。 Vineer 的清单收录了 invisible tutorial，shane wei 注释为「无形新手引导」。",
   "oneLiner": "无形新手引导是把教学无缝融入游戏过程的设计方法：不依赖弹窗和文字说明，而是通过关卡布局、视觉暗示和操作反馈，让玩家在游玩中自然学会操作和规则，同时不打断游戏节奏。",
   "aiHighlight": "让 AI 设计游戏开场或产品新手流程时，要求用无形新手引导，通过关卡、布局和反馈本身教学，而不是依赖文字弹窗。",
   "explanation": [
